@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: agtop
 Components: main
-Date: Thu, 13 Aug 2026 22:48:26 +0000
+Date: Sat, 12 Dec 2026 10:01:55 +0000
 Label: agtop
 Origin: MBrassey
 Suite: stable
 MD5Sum:
- 9c36ed3c5b297fc68dd1d84679468d47            34152 Packages
- e8b5d1c600ce5f4c34370dee4b54b689             4245 Packages.gz
- 36b6e57c565f64b19de4b90dd364a9a2              136 Release
+ 97a875d7ddcaec28d15d1617409b6ff2            35186 Packages
+ f45da7fb2b057749e2859eb0b61892c0             4355 Packages.gz
+ 0d80821099fb6ed75048c53f31e2e7b4              136 Release
 SHA1:
- ac3cfbf276ab81d2205af473c2954795d5e00d6b            34152 Packages
- 4cca038efe4bd25e37ec421b664f94fdd7ff3df2             4245 Packages.gz
- 1de764b149f7c7b4032bf98134f51407116d1abd              136 Release
+ 6f6f9004ec73800e3fbd72118d91515ff7bfcb8c            35186 Packages
+ 364ae88cdbd7610ee28c1615b65681821bfbc559             4355 Packages.gz
+ 66eccf2dcb93a44c2c282f5f426f8ed2787bb0d3              136 Release
 SHA256:
- 435d4bc2587e5cbfcf4e34c556bacd7fe64e34a2e32caba0b22767c9b2cd9ae0            34152 Packages
- cf0818028af870af12aa56212c5708e950eca1c9aff5fe8a36b892a4e2ca70bd             4245 Packages.gz
- 14f9bf0ffc812e3f1f957ab1a4acb3caa715572a0acaaac4994154095cf57d91              136 Release
+ a2b0bb265050db83b2fb649acaba5d28e28b13a0e5927514c7f3b35526097fb6            35186 Packages
+ cef67479f19a93dc988483f10093e30d55cae1d9a4b449bb13a559116bb5c6e4             4355 Packages.gz
+ a164c3c32ffc625edf6035edb750128f750ac0e11b19448ee65c84386cded590              136 Release
 SHA512:
- bd9b4e4a94ce10fba4db1d167404e2426b60d7e3cbf71aac9d730c1901061424ead993bd273d468ac13d179d207b3f44ccc97704de7219954475abb1ba68ab52            34152 Packages
- ad41f5e3b28d554c6153c29e64feeca111dd9efe8939451f3fb27982ee26cc321a214f37df32bb3457cbc446b3f56a6ee2c74663f5e06dd70783baae11c73775             4245 Packages.gz
- 1407e8906f6788efe4dd63574a9989b55837775c9d5cac6bef059629e26a64d4d8c251ac6c3191a07994bbc06be648293b1291300677e633f854ea2045997988              136 Release
+ e38999addeab7aa792291083e89fc271fdd7e9a4372c4e8686917a96915b2d690d4ffc669e66c7b51443682bcbf0793225de75475ebe9448c5b0aa6834bc7dac            35186 Packages
+ dc0975987b4c90042c9feb45ab7357f305ec795ad241f4d19abb81c434af6879140246bf89d156d0a73b8fe6f3f4a869053ea2d6cd8eb4de0d0fc51a44d667f4             4355 Packages.gz
+ 5cc35e08c8eb098c54038e9d2bcdca66106a691f730651f783c7fd494a2a58ff3fc33e3dbc68a57cd380f90cf6b4784401524741d89b6ea33965ff8f996f82bb              136 Release
